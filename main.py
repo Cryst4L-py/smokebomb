@@ -7,7 +7,7 @@ from discord.ext import commands, tasks
 import pyautogui, cv2, numpy as np
 from pynput.keyboard import Key, Listener
 
-TOKEN = "MTUxNTM3NDE1NDQwNzIxOTMyMQ.Gzxf0Y.kK-1AXXsLkBksh5HA82ZIZgfEGe45Wl319aGmY"
+TOKEN = "BOT_DISCORD_TOKEN"
 PREFIX = "!"
 VERSION = "2.0.0"
 UPDATE_URL = "https://raw.githubusercontent.com/Cryst4L-py/smokebomb/main/main.py"
